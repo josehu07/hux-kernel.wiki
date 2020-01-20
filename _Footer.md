@@ -1,1 +1,1 @@
-Guanzhou Jose Hu @ Jan 2020
+Guanzhou Jose Hu @ 2020
