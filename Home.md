@@ -11,4 +11,4 @@ I will document the whole development process of Hux plus everything I reckon im
 4. ...
 
 
-Enjoy 😁
+Enjoy! 😁
