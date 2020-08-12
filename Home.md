@@ -11,8 +11,8 @@ I will document the whole development process of Hux plus everything I reckon im
     - [3. VGA Text Mode Display](https://github.com/hgz12345ssdlh/hux-kernel/wiki/3.-VGA-Text-Mode-Display)
     - [4. Formatted Printing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/4.-Formatted-Printing)
     - [5. Debugging & Testing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/5.-Debugging-&-Testing)
-- ***Memory Management*** (Virtualization)
-    - [6. Intro to Memory Management](https://github.com/hgz12345ssdlh/hux-kernel/wiki/6.-Intro-to-Memory-Management)
+- ***Memory Management*** (*Virtualization*)
+    - [6. Virtual Memory Theory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/6.-Virtual-Memory-Theory)
 
 
 Enjoy! 😁
