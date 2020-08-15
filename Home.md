@@ -19,4 +19,7 @@ I will document the whole development process of Hux plus everything I reckon im
     - ...
 
 
+You will need basic operating systems knowledge before reading these dev documents. The [OSTEP](http://pages.cs.wisc.edu/~remzi/OSTEP/) book is a good resource.
+
+
 Enjoy! 😁
