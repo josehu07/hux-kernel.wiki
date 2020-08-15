@@ -1,6 +1,11 @@
 Welcome to the Hux kernel wiki!
 
-I will document the whole development process of Hux plus everything I reckon important here. If there are any typos/mistakes/errors, please [raise an issue](https://github.com/hgz12345ssdlh/hux-kernel/issues)!
+
+# Developing A Toy Operating System Kernel From Scratch
+
+I will document the whole development process of Hux plus everything I reckon important here. This wiki essentially serves as a tutorial on how to develop one's own toy OS kernel from scratch. I will try to keep a balance between theory and practice (implementation), and explain all the important details in a clear way.
+
+If there are any typos/mistakes/errors, please [raise an issue](https://github.com/hgz12345ssdlh/hux-kernel/issues)!
 
 
 ## Table of Contents
@@ -10,12 +15,13 @@ I will document the whole development process of Hux plus everything I reckon im
     - [2. The Very First Skeleton](https://github.com/hgz12345ssdlh/hux-kernel/wiki/2.-The-Very-First-Skeleton)
     - [3. VGA Text Mode Display](https://github.com/hgz12345ssdlh/hux-kernel/wiki/3.-VGA-Text-Mode-Display)
     - [4. Formatted Printing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/4.-Formatted-Printing)
-- ***Some More Preparations***
+- ***Meaty Skeleton***
     - [5. Debugging & Testing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/5.-Debugging-&-Testing)
     - [6. Global Descriptor Table](https://github.com/hgz12345ssdlh/hux-kernel/wiki/6.-Global-Descriptor-Table)
     - [7. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/7.-Handling-Interrupts)
+    - [8. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/7.-Handling-Interrupts)
 - ***Memory Management*** (*Virtualization*)
-    - [8. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/8.-Intro-to-Virtual-Memory)
+    - [9. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/9.-Intro-to-Virtual-Memory)
     - ...
 
 
