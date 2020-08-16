@@ -19,7 +19,7 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [5. Debugging & Testing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/5.-Debugging-&-Testing)
     - [6. Global Descriptor Table](https://github.com/hgz12345ssdlh/hux-kernel/wiki/6.-Global-Descriptor-Table)
     - [7. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/7.-Handling-Interrupts)
-    - [8. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/7.-Handling-Interrupts)
+    - [8. External Device Support](https://github.com/hgz12345ssdlh/hux-kernel/wiki/8.-External-Device-Support)
 - ***Memory Management*** (*Virtualization*)
     - [9. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/9.-Intro-to-Virtual-Memory)
     - ...
