@@ -10,22 +10,23 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
 
 ## Table of Contents
 
-- [1. Prerequisite Readings](https://github.com/hgz12345ssdlh/hux-kernel/wiki/01.-Prerequisite-Readings)
+- [01. Prerequisite Readings](https://github.com/hgz12345ssdlh/hux-kernel/wiki/01.-Prerequisite-Readings)
 - ***Bare Bones***
-    - [2. The Very First Skeleton](https://github.com/hgz12345ssdlh/hux-kernel/wiki/02.-The-Very-First-Skeleton)
-    - [3. VGA Text Mode Display](https://github.com/hgz12345ssdlh/hux-kernel/wiki/03.-VGA-Text-Mode-Display)
-    - [4. Formatted Printing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/04.-Formatted-Printing)
+    - [02. The Very First Skeleton](https://github.com/hgz12345ssdlh/hux-kernel/wiki/02.-The-Very-First-Skeleton)
+    - [03. VGA Text Mode Display](https://github.com/hgz12345ssdlh/hux-kernel/wiki/03.-VGA-Text-Mode-Display)
+    - [04. Formatted Printing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/04.-Formatted-Printing)
 - ***Meaty Skeleton***
-    - [5. Debugging & Testing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/05.-Debugging-&-Testing)
-    - [6. Global Descriptor Table](https://github.com/hgz12345ssdlh/hux-kernel/wiki/06.-Global-Descriptor-Table)
-    - [7. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/07.-Handling-Interrupts)
-    - [8. External Device Support](https://github.com/hgz12345ssdlh/hux-kernel/wiki/08.-External-Device-Support)
-- ***Memory Management*** (Virtualization)
-    - [9. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Intro-to-Virtual-Memory)
+    - [05. Debugging & Testing](https://github.com/hgz12345ssdlh/hux-kernel/wiki/05.-Debugging-&-Testing)
+    - [06. Global Descriptor Table](https://github.com/hgz12345ssdlh/hux-kernel/wiki/06.-Global-Descriptor-Table)
+    - [07. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/07.-Handling-Interrupts)
+    - [08. External Device Support](https://github.com/hgz12345ssdlh/hux-kernel/wiki/08.-External-Device-Support)
+- ***Virtualization*** (Process, Memory Management)
+    - [09. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Intro-to-Virtual-Memory)
+    - [10. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/10.-Abstraction-of-Process)
     - ...
-- ***CPU Scheduling*** (Concurrency)
+- ***Concurrency*** (Synchronization, Scheduling)
     - ...
-- ***Simple File System*** (Persistence)
+- ***Persistence*** (Storage Device, File System)
     - ...
 
 
