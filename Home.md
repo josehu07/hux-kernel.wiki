@@ -20,17 +20,19 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [06. Global Descriptor Table](https://github.com/hgz12345ssdlh/hux-kernel/wiki/06.-Global-Descriptor-Table)
     - [07. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/07.-Handling-Interrupts)
     - [08. External Device Support](https://github.com/hgz12345ssdlh/hux-kernel/wiki/08.-External-Device-Support)
-- ***Virtualization*** (Process, Memory Management)
-    - [09. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Intro-to-Virtual-Memory)
-    - [10. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/10.-Abstraction-of-Process)
+- ***Virtualizing the CPU*** (Processes, Scheduling)
+    - [09. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Abstraction-of-Process)
     - ...
-- ***Concurrency*** (Synchronization, Scheduling)
+- ***Virtualizing the Memory*** (Memory Management)
+    - [??. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/99.-Intro-to-Virtual-Memory)
     - ...
-- ***Persistence*** (Storage Device, File System)
+- ***Concurrency*** (Threads, Synchronization)
+    - ...
+- ***Persistence*** (Storage Stack, File System)
     - ...
 
 
-You will need basic operating systems knowledge before reading these dev documents. The [OSTEP](http://pages.cs.wisc.edu/~remzi/OSTEP/) book is a good resource.
+You will need basic operating systems knowledge before reading these dev documents. The [OSTEP](http://pages.cs.wisc.edu/~remzi/OSTEP/) book is a good resource. Also check out my structured [reading note](https://www.josehu.com/notes) of the book.
 
 
 Enjoy! 😁
