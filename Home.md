@@ -23,6 +23,7 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
 - ***Virtualizing the Memory*** (Paging, Heap Memory Allocator)
     - [09. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Intro-to-Virtual-Memory)
     - [10. Two-Level Paging Setup](https://github.com/hgz12345ssdlh/hux-kernel/wiki/10.-Two-Level-Paging-Setup)
+    - [11. Heap Memory Allocator](https://github.com/hgz12345ssdlh/hux-kernel/wiki/11.-Heap-Memory-Allocator)
     - ...
 - ***Virtualizing the CPU*** (User Processes, Scheduling)
     - [??. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Abstraction-of-Process)
