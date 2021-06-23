@@ -20,13 +20,13 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [06. Global Descriptor Table](https://github.com/hgz12345ssdlh/hux-kernel/wiki/06.-Global-Descriptor-Table)
     - [07. Handling Interrupts](https://github.com/hgz12345ssdlh/hux-kernel/wiki/07.-Handling-Interrupts)
     - [08. External Device Support](https://github.com/hgz12345ssdlh/hux-kernel/wiki/08.-External-Device-Support)
-- ***Virtualizing the Memory*** (Paging, Heap Memory Allocator)
+- ***Virtualizing the Memory*** (Paging, Heap Memory)
     - [09. Intro to Virtual Memory](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Intro-to-Virtual-Memory)
     - [10. Two-Level Paging Setup](https://github.com/hgz12345ssdlh/hux-kernel/wiki/10.-Two-Level-Paging-Setup)
     - [11. Heap Memory Allocator](https://github.com/hgz12345ssdlh/hux-kernel/wiki/11.-Heap-Memory-Allocator)
-    - ...
+    - [12. Aligned SLAB Allocator](https://github.com/hgz12345ssdlh/hux-kernel/wiki/12.-Aligned-SLAB-Allocator)
 - ***Virtualizing the CPU*** (User Processes, Scheduling)
-    - [??. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Abstraction-of-Process)
+    - [13. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Abstraction-of-Process)
     - ...
 - ***Concurrency*** (Threads, Synchronization)
     - ...
