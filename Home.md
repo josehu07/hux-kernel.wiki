@@ -26,7 +26,8 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [11. Heap Memory Allocator](https://github.com/hgz12345ssdlh/hux-kernel/wiki/11.-Heap-Memory-Allocator)
     - [12. Aligned SLAB Allocators](https://github.com/hgz12345ssdlh/hux-kernel/wiki/12.-Aligned-SLAB-Allocators)
 - ***Virtualizing the CPU*** (User Processes, Scheduling)
-    - [13. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/09.-Abstraction-of-Process)
+    - [13. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/13.-Abstraction-of-Process)
+    - [14. User Mode Execution](https://github.com/hgz12345ssdlh/hux-kernel/wiki/14.-User-Mode-Execution)
     - ...
 - ***Concurrency*** (Threads, Synchronization)
     - ...
