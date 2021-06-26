@@ -28,6 +28,7 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
 - ***Virtualizing the CPU*** (User Processes, Scheduling)
     - [13. Abstraction of Process](https://github.com/hgz12345ssdlh/hux-kernel/wiki/13.-Abstraction-of-Process)
     - [14. User Mode Execution](https://github.com/hgz12345ssdlh/hux-kernel/wiki/14.-User-Mode-Execution)
+    - [15. Essential System Calls](https://github.com/hgz12345ssdlh/hux-kernel/wiki/15.-Essential-System-Calls)
     - ...
 - ***Concurrency*** (Threads, Synchronization)
     - ...
