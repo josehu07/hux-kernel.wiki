@@ -31,6 +31,7 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [15. System Calls API Setup](https://github.com/hgz12345ssdlh/hux-kernel/wiki/15.-System-Calls-API-Setup)
     - [16. Essential System Calls](https://github.com/hgz12345ssdlh/hux-kernel/wiki/16.-Essential-System-Calls)
     - [17. Time-Sharing Scheduler](https://github.com/hgz12345ssdlh/hux-kernel/wiki/17.-Time-Sharing-Scheduler)
+- Midpoint: The Shell - Part I
 - ***Concurrency*** (Threads, Synchronization)
     - ...
 - ***Persistence*** (Storage Stack, File System)
