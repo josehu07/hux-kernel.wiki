@@ -30,7 +30,7 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [14. User Mode Execution](https://github.com/hgz12345ssdlh/hux-kernel/wiki/14.-User-Mode-Execution)
     - [15. System Calls API Setup](https://github.com/hgz12345ssdlh/hux-kernel/wiki/15.-System-Calls-API-Setup)
     - [16. Essential System Calls](https://github.com/hgz12345ssdlh/hux-kernel/wiki/16.-Essential-System-Calls)
-    - [17. Time-Sharing Scheduler](https://github.com/hgz12345ssdlh/hux-kernel/wiki/17.-Time-Sharing-Scheduler)
+    - [17. Time-Sharing Scheduler](https://github.com/hgz12345ssdlh/hux-kernel/wiki/17.-Time‐Sharing-Scheduler)
 - ***Persistence*** (Hard Disk Driver, File System)
     - ...
 - ***Concurrency*** (Multi-Threading, Synchronization)
