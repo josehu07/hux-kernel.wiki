@@ -32,6 +32,7 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [16. Essential System Calls](https://github.com/hgz12345ssdlh/hux-kernel/wiki/16.-Essential-System-Calls)
     - [17. Time-Sharing Scheduler](https://github.com/hgz12345ssdlh/hux-kernel/wiki/17.-Time‐Sharing-Scheduler)
 - ***Persistence*** (Hard Disk Driver, File System)
+    - [18. IDE Hard Disk Driver](https://github.com/hgz12345ssdlh/hux-kernel/wiki/18.-IDE-Hard-Disk-Driver)
     - ...
 - ***Concurrency*** (Multi-Threading, Synchronization)
     - ...
