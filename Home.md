@@ -37,6 +37,7 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [20. File System Internals](https://github.com/hgz12345ssdlh/hux-kernel/wiki/20.-File-System-Internals)
     - ...
 - ***Concurrency*** (Multi-Threading, Synchronization)
+    - [30. Spinlocks & Parking Locks](https://github.com/hgz12345ssdlh/hux-kernel/wiki/30.-Spinlocks-&-Parking-Locks)
     - ...
 
 
