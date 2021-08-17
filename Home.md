@@ -34,7 +34,8 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
 - ***Persistence*** (Hard Disk Driver, File System)
     - [18. IDE Hard Disk Driver](https://github.com/hgz12345ssdlh/hux-kernel/wiki/18.-IDE-Hard-Disk-Driver)
     - [19. File System Interface](https://github.com/hgz12345ssdlh/hux-kernel/wiki/19.-File-System-Interface)
-    - [20. File System Internals](https://github.com/hgz12345ssdlh/hux-kernel/wiki/20.-File-System-Internals)
+    - [20. FS Data Structures](https://github.com/hgz12345ssdlh/hux-kernel/wiki/20.-FS-Data-Structures)
+    - [21. FS-Related Syscalls](https://github.com/hgz12345ssdlh/hux-kernel/wiki/21.-FS‐Related-Syscalls)
     - ...
 - ***Concurrency*** (Multi-Threading, Synchronization)
     - [30. Adopting Mutex Locks](https://github.com/hgz12345ssdlh/hux-kernel/wiki/30.-Adopting-Mutex-Locks)
