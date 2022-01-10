@@ -37,9 +37,12 @@ If there are any typos/mistakes/errors, please [raise an issue](https://github.c
     - [20. FS Data Structures](https://github.com/josehu07/hux-kernel/wiki/20.-FS-Data-Structures)
     - [21. FS Internal Operations](https://github.com/josehu07/hux-kernel/wiki/21.-FS-Internal-Operations)
     - [22. File-Related Syscalls](https://github.com/josehu07/hux-kernel/wiki/22.-File‐Related-Syscalls)
+    - 23. Page Cache Implementation?
+    - 24. Journaling for Consistency?
     - ...
 - ***Concurrency*** (Multi-Threading, Synchronization)
     - [30. Adopting Mutex Locks](https://github.com/josehu07/hux-kernel/wiki/30.-Adopting-Mutex-Locks)
+    - 31. Introducing Threads?
     - ...
 
 
